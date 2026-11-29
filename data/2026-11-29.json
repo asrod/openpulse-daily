@@ -1,0 +1,1779 @@
+{
+  "published_at": "2026-11-29T01:17:19.128149+00:00",
+  "as_of": "2026-11-29T01:17:17.734693+00:00",
+  "window": "24h",
+  "coverage": "Tracked public repositories only. Growth uses available recent history. Activity compares the latest four complete weeks across repositories with complete data; incomplete periods remain unavailable.",
+  "repositories": [
+    {
+      "id": 1472451283,
+      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+      "language": "Rust",
+      "github_topics": [
+        "compatibility-layer",
+        "directx-12",
+        "dlss",
+        "frame-generation",
+        "nvidia",
+        "rust"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "GPL-3.0",
+      "github_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "stars_count": 6984,
+      "forks_count": 2280,
+      "created_at": "2026-11-25T23:35:29+00:00",
+      "pushed_at": "2026-11-29T00:24:46+00:00",
+      "first_seen_at": "2026-11-27T14:09:40.746845+00:00",
+      "observed_at": "2026-11-29T01:10:29.491630+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 0,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 0,
+        "merged_prs": 0,
+        "active_contributors": 0,
+        "fetched_at": "2026-11-27T14:11:00.376168+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 38,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 38,
+            "percent": 38
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T14:19:06+00:00",
+        "started_at": "2026-11-28T14:22:00.712072+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-26T21:26:28+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 38,
+        "examined_commits": 200,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T14:22:09.302158+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 3633,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:09:58.236390+00:00",
+        "observed_at": "2026-11-29T00:56:49.826865+00:00",
+        "actual_window_seconds": 85611.590475,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1183888342,
+      "full_name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "github_topics": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "muse",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/stablyai/orca",
+      "stars_count": 143784,
+      "forks_count": 9214,
+      "created_at": "2026-03-17T03:28:57+00:00",
+      "pushed_at": "2026-11-29T01:04:02+00:00",
+      "first_seen_at": "2026-10-16T04:15:00.607313+00:00",
+      "observed_at": "2026-11-29T01:04:10.428705+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 100,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 6452,
+        "merged_prs": 3405,
+        "active_contributors": 234,
+        "fetched_at": "2026-11-22T13:22:14.206097+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 2,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 2,
+            "percent": 2
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-29T00:28:01+00:00",
+        "started_at": "2026-11-29T00:30:41.618248+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-28T17:09:42+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 2,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-29T00:30:50.740152+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1302,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:03:37.995212+00:00",
+        "observed_at": "2026-11-29T01:04:10.428705+00:00",
+        "actual_window_seconds": 86432.433493,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1455879258,
+      "full_name": "pithings/unkernel",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "language": "TypeScript",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "GPL-2.0",
+      "github_url": "https://github.com/pithings/unkernel",
+      "stars_count": 3501,
+      "forks_count": 233,
+      "created_at": "2026-11-12T22:06:00+00:00",
+      "pushed_at": "2026-11-28T22:45:49+00:00",
+      "first_seen_at": "2026-11-23T03:20:14.336390+00:00",
+      "observed_at": "2026-11-29T01:05:57.201864+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 52,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 119,
+        "merged_prs": 0,
+        "active_contributors": 1,
+        "fetched_at": "2026-11-23T18:34:55.684665+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 2,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 2,
+            "percent": 2
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T20:36:35+00:00",
+        "started_at": "2026-11-28T21:12:47.327270+00:00",
+        "prs_checked": 39,
+        "range_start": "2026-11-22T22:29:33+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 2,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T21:12:56.164492+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1259,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:05:07.954284+00:00",
+        "observed_at": "2026-11-29T01:05:57.201864+00:00",
+        "actual_window_seconds": 86449.24758,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1229774092,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "github_topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars_count": 27351,
+      "forks_count": 2845,
+      "created_at": "2026-05-05T11:22:32+00:00",
+      "pushed_at": "2026-11-28T22:47:16+00:00",
+      "first_seen_at": "2026-11-18T02:02:50.309967+00:00",
+      "observed_at": "2026-11-29T01:04:10.980667+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 90,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 122,
+        "merged_prs": 73,
+        "active_contributors": 12,
+        "fetched_at": "2026-11-23T07:24:55.963887+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 38,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 38,
+            "percent": 38
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T13:35:08+00:00",
+        "started_at": "2026-11-28T14:27:22.713327+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-16T12:08:01+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 38,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T14:27:26.894574+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1245,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:03:38.573873+00:00",
+        "observed_at": "2026-11-29T01:04:10.980667+00:00",
+        "actual_window_seconds": 86432.406794,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1222953295,
+      "full_name": "NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "Apache-2.0",
+      "github_url": "https://github.com/NVIDIA/auto-ontology",
+      "stars_count": 16880,
+      "forks_count": 1509,
+      "created_at": "2026-04-27T21:45:56+00:00",
+      "pushed_at": "2026-11-28T20:53:30+00:00",
+      "first_seen_at": "2026-11-03T13:16:23.354647+00:00",
+      "observed_at": "2026-11-29T01:03:14.673914+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 88,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 74,
+        "merged_prs": 42,
+        "active_contributors": 15,
+        "fetched_at": "2026-11-22T15:17:16.245210+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 3,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 3,
+            "percent": 3
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-26T09:59:59+00:00",
+        "started_at": "2026-11-29T00:13:49.057781+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-24T08:26:35+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 3,
+        "examined_commits": 200,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-29T00:14:00.670991+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1129,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:02:48.880534+00:00",
+        "observed_at": "2026-11-29T01:03:14.673914+00:00",
+        "actual_window_seconds": 86425.79338,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1209966933,
+      "full_name": "morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "github_topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/morluto/rea",
+      "stars_count": 482279,
+      "forks_count": 117055,
+      "created_at": "2026-04-14T00:51:32+00:00",
+      "pushed_at": "2026-11-29T01:03:53+00:00",
+      "first_seen_at": "2026-10-16T02:29:18.975098+00:00",
+      "observed_at": "2026-11-29T01:15:19.718037+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 100,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 4834,
+        "merged_prs": 3376,
+        "active_contributors": 76,
+        "fetched_at": "2026-11-23T08:35:02.863490+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T20:32:24+00:00",
+        "started_at": "2026-11-28T20:40:14.323099+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-27T18:48:32+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T20:40:19.411536+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1126,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:00:45.560070+00:00",
+        "observed_at": "2026-11-29T01:01:29.708318+00:00",
+        "actual_window_seconds": 86444.148248,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1410961834,
+      "full_name": "BaaRai/ARTEX",
+      "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "github_topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "AGPL-3.0",
+      "github_url": "https://github.com/BaaRai/ARTEX",
+      "stars_count": 24698,
+      "forks_count": 9117,
+      "created_at": "2026-10-08T21:14:39+00:00",
+      "pushed_at": "2026-11-28T23:19:18+00:00",
+      "first_seen_at": "2026-11-16T09:27:21.592139+00:00",
+      "observed_at": "2026-11-29T01:14:07.961742+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 96,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 466,
+        "merged_prs": 244,
+        "active_contributors": 38,
+        "fetched_at": "2026-11-23T07:22:41.161637+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 8,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 8,
+            "percent": 8
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T18:24:53+00:00",
+        "started_at": "2026-11-28T21:48:04.936494+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-25T15:28:18+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 8,
+        "examined_commits": 200,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T21:48:25.245905+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1112,
+        "status": "ready",
+        "baseline_at": "2026-11-28T00:58:51.426050+00:00",
+        "observed_at": "2026-11-29T00:59:23.174761+00:00",
+        "actual_window_seconds": 86431.748711,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1273646780,
+      "full_name": "togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": null,
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": null,
+      "github_url": "https://github.com/togg53192-cmd/jailbreaks",
+      "stars_count": 23116,
+      "forks_count": 4995,
+      "created_at": "2026-06-18T18:21:25+00:00",
+      "pushed_at": "2026-11-25T22:17:08+00:00",
+      "first_seen_at": "2026-10-26T17:00:25.689712+00:00",
+      "observed_at": "2026-11-29T01:15:57.128676+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 82,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 75,
+        "merged_prs": 9,
+        "active_contributors": 4,
+        "fetched_at": "2026-11-22T14:13:18.474883+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-25T07:16:19+00:00",
+        "started_at": "2026-11-28T15:23:13.884089+00:00",
+        "prs_checked": 18,
+        "range_start": "2026-10-06T17:13:50+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 165,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T15:23:31.922019+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1038,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:02:02.209640+00:00",
+        "observed_at": "2026-11-29T01:02:25.098907+00:00",
+        "actual_window_seconds": 86422.889267,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1472124387,
+      "full_name": "Reukix/Reloc",
+      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "AGPL-3.0",
+      "github_url": "https://github.com/Reukix/Reloc",
+      "stars_count": 2638,
+      "forks_count": 570,
+      "created_at": "2026-11-25T17:29:48+00:00",
+      "pushed_at": "2026-11-28T17:53:35+00:00",
+      "first_seen_at": "2026-11-27T01:05:33.749585+00:00",
+      "observed_at": "2026-11-29T01:06:44.092576+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 0,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 0,
+        "merged_prs": 0,
+        "active_contributors": 0,
+        "fetched_at": "2026-11-27T01:07:08.514048+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T17:52:38+00:00",
+        "started_at": "2026-11-29T01:14:25.494318+00:00",
+        "prs_checked": 3,
+        "range_start": "2026-11-25T18:49:52+00:00",
+        "sample_size": 11,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 11,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-29T01:14:28.333603+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 993,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:06:23.842219+00:00",
+        "observed_at": "2026-11-29T01:06:44.092576+00:00",
+        "actual_window_seconds": 86420.250357,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1468649172,
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "language": "JavaScript",
+      "github_topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "stars_count": 1783,
+      "forks_count": 248,
+      "created_at": "2026-11-23T11:06:07+00:00",
+      "pushed_at": "2026-11-28T20:53:45+00:00",
+      "first_seen_at": "2026-11-27T17:40:40.044322+00:00",
+      "observed_at": "2026-11-29T01:12:59.783456+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 0,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 0,
+        "merged_prs": 0,
+        "active_contributors": 0,
+        "fetched_at": "2026-11-27T17:43:17.904607+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 53,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 46,
+            "percent": 53
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T08:59:01+00:00",
+        "started_at": "2026-11-28T17:52:17.038466+00:00",
+        "prs_checked": 8,
+        "range_start": "2026-11-23T23:32:04+00:00",
+        "sample_size": 87,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 46,
+        "examined_commits": 96,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T17:52:24.423236+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 930,
+        "status": "ready",
+        "baseline_at": "2026-11-28T00:41:58.508018+00:00",
+        "observed_at": "2026-11-29T00:41:40.440412+00:00",
+        "actual_window_seconds": 86381.932394,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1073224795,
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "github_topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/obra/superpowers",
+      "stars_count": 329156,
+      "forks_count": 29291,
+      "created_at": "2025-10-09T19:45:18+00:00",
+      "pushed_at": "2026-11-28T05:13:56+00:00",
+      "first_seen_at": "2026-10-16T02:29:22.065692+00:00",
+      "observed_at": "2026-11-29T01:15:13.951529+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 83,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 23,
+        "merged_prs": 16,
+        "active_contributors": 23,
+        "fetched_at": "2026-11-22T10:12:42.922970+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-03T22:17:07+00:00",
+        "started_at": "2026-11-28T20:07:58.807505+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-06-16T17:09:47+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T20:08:04.371117+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 833,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:00:43.553353+00:00",
+        "observed_at": "2026-11-29T01:02:05.948161+00:00",
+        "actual_window_seconds": 86482.394808,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1426842914,
+      "full_name": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": null,
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "Apache-2.0",
+      "github_url": "https://github.com/google-gemini/demolab",
+      "stars_count": 1835,
+      "forks_count": 94,
+      "created_at": "2026-10-20T10:05:59+00:00",
+      "pushed_at": "2026-11-27T13:47:31+00:00",
+      "first_seen_at": "2026-11-28T01:06:25.885345+00:00",
+      "observed_at": "2026-11-29T01:07:24.220210+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 65,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 2,
+        "merged_prs": 1,
+        "active_contributors": 1,
+        "fetched_at": "2026-11-28T01:06:59.213484+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-27T13:33:34+00:00",
+        "started_at": "2026-11-29T01:13:02.427331+00:00",
+        "prs_checked": 3,
+        "range_start": "2026-10-20T09:58:37+00:00",
+        "sample_size": 4,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 6,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-29T01:13:09.006435+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 833,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:06:25.885345+00:00",
+        "observed_at": "2026-11-29T01:07:24.220210+00:00",
+        "actual_window_seconds": 86458.334865,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1153130349,
+      "full_name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "github_topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/pingdotgg/t3code",
+      "stars_count": 83005,
+      "forks_count": 14620,
+      "created_at": "2026-02-08T23:46:22+00:00",
+      "pushed_at": "2026-11-29T01:02:50+00:00",
+      "first_seen_at": "2026-10-16T08:48:14.917892+00:00",
+      "observed_at": "2026-11-29T01:04:09.735760+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 100,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 9301,
+        "merged_prs": 5567,
+        "active_contributors": 331,
+        "fetched_at": "2026-11-22T16:24:19.727078+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 3,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 3,
+            "percent": 3
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T23:00:07+00:00",
+        "started_at": "2026-11-28T23:08:28.553278+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-28T13:59:11+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 3,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T23:08:32.475457+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 811,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:03:55.312007+00:00",
+        "observed_at": "2026-11-29T01:04:09.735760+00:00",
+        "actual_window_seconds": 86414.423753,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1471422729,
+      "full_name": "alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "language": "Assembly",
+      "github_topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/alesha-pro/llm.asm",
+      "stars_count": 2985,
+      "forks_count": 463,
+      "created_at": "2026-11-25T07:28:51+00:00",
+      "pushed_at": "2026-11-28T18:24:45+00:00",
+      "first_seen_at": "2026-11-26T02:36:20.859523+00:00",
+      "observed_at": "2026-11-29T01:06:42.807363+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 0,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 0,
+        "merged_prs": 0,
+        "active_contributors": 0,
+        "fetched_at": "2026-11-26T02:37:21.208781+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-27T20:40:18+00:00",
+        "started_at": "2026-11-28T14:44:29.109198+00:00",
+        "prs_checked": 14,
+        "range_start": "2026-11-25T07:28:56+00:00",
+        "sample_size": 4,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 4,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T14:44:33.244846+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 761,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:06:56.662081+00:00",
+        "observed_at": "2026-11-29T01:06:42.807363+00:00",
+        "actual_window_seconds": 86386.145282,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1471624301,
+      "full_name": "nexu-io/opengame",
+      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "language": "TypeScript",
+      "github_topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "Apache-2.0",
+      "github_url": "https://github.com/nexu-io/opengame",
+      "stars_count": 2986,
+      "forks_count": 457,
+      "created_at": "2026-11-25T10:35:45+00:00",
+      "pushed_at": "2026-11-28T19:58:42+00:00",
+      "first_seen_at": "2026-11-26T16:00:47.586719+00:00",
+      "observed_at": "2026-11-29T01:16:52.481164+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 0,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 0,
+        "merged_prs": 0,
+        "active_contributors": 0,
+        "fetched_at": "2026-11-26T16:04:05.296409+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 3,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 3,
+            "percent": 3
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T15:21:31+00:00",
+        "started_at": "2026-11-28T16:13:25.091836+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-25T15:39:08+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 3,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T16:13:41.375697+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 724,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:03:37.317996+00:00",
+        "observed_at": "2026-11-29T01:02:43.910936+00:00",
+        "actual_window_seconds": 86346.59294,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1261204838,
+      "full_name": "mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "github_topics": [
+        "accessibility",
+        "ai-agents",
+        "android",
+        "app-review-guidelines",
+        "app-store",
+        "app-store-connect",
+        "app-store-rejection",
+        "app-store-review",
+        "claude-code",
+        "coppa",
+        "data-safety",
+        "eu-ai-act",
+        "gdpr",
+        "google-play",
+        "google-play-policy",
+        "ios",
+        "mobile-compliance",
+        "play-console",
+        "pre-submission-checklist",
+        "privacy-manifest"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "NOASSERTION",
+      "github_url": "https://github.com/mjmirza/app-store-compliance",
+      "stars_count": 8629,
+      "forks_count": 695,
+      "created_at": "2026-06-06T11:29:45+00:00",
+      "pushed_at": "2026-11-28T21:17:28+00:00",
+      "first_seen_at": "2026-11-18T14:13:11.441429+00:00",
+      "observed_at": "2026-11-29T01:14:01.602535+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 75,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 18,
+        "merged_prs": 18,
+        "active_contributors": 1,
+        "fetched_at": "2026-11-23T07:25:18.066247+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T15:51:28+00:00",
+        "started_at": "2026-11-28T16:23:15.763969+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-08-24T12:14:11+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T16:23:19.750005+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 713,
+        "status": "ready",
+        "baseline_at": "2026-11-28T00:59:27.894921+00:00",
+        "observed_at": "2026-11-29T01:00:49.545986+00:00",
+        "actual_window_seconds": 86481.651065,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1266797999,
+      "full_name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "github_topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/DietrichGebert/ponytail",
+      "stars_count": 200839,
+      "forks_count": 11429,
+      "created_at": "2026-06-12T00:52:37+00:00",
+      "pushed_at": "2026-11-22T02:31:58+00:00",
+      "first_seen_at": "2026-10-16T04:11:31.018911+00:00",
+      "observed_at": "2026-11-29T01:14:02.168217+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 75,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 8,
+        "merged_prs": 7,
+        "active_contributors": 5,
+        "fetched_at": "2026-11-22T10:23:53.085945+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 3,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 3,
+            "percent": 3
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-22T02:31:58+00:00",
+        "started_at": "2026-11-28T18:04:36.369085+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-10-05T03:03:25+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 3,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T18:04:53.716170+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 702,
+        "status": "ready",
+        "baseline_at": "2026-11-28T00:58:15.340780+00:00",
+        "observed_at": "2026-11-29T00:58:46.461619+00:00",
+        "actual_window_seconds": 86431.120839,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1413906275,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "Dart",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "AGPL-3.0",
+      "github_url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars_count": 1613,
+      "forks_count": 154,
+      "created_at": "2026-10-11T04:00:54+00:00",
+      "pushed_at": "2026-11-29T00:01:53+00:00",
+      "first_seen_at": "2026-11-27T21:24:25.940586+00:00",
+      "observed_at": "2026-11-29T01:09:51.618598+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 51,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 97,
+        "merged_prs": 0,
+        "active_contributors": 1,
+        "fetched_at": "2026-11-27T21:25:10.930562+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T18:58:16+00:00",
+        "started_at": "2026-11-28T21:32:37.024227+00:00",
+        "prs_checked": 7,
+        "range_start": "2026-10-29T00:28:55+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 174,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T21:32:44.390477+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 699,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:24:35.784548+00:00",
+        "observed_at": "2026-11-29T01:09:51.618598+00:00",
+        "actual_window_seconds": 85515.83405,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1473500322,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "github_topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "stars_count": 1364,
+      "forks_count": 150,
+      "created_at": "2026-11-26T17:53:07+00:00",
+      "pushed_at": "2026-11-29T00:13:08+00:00",
+      "first_seen_at": "2026-11-27T01:05:30.377399+00:00",
+      "observed_at": "2026-11-29T01:05:59.252609+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 0,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 0,
+        "merged_prs": 0,
+        "active_contributors": 0,
+        "fetched_at": "2026-11-27T01:06:05.429005+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T13:28:59+00:00",
+        "started_at": "2026-11-28T13:31:48.977668+00:00",
+        "prs_checked": 5,
+        "range_start": "2026-11-26T18:35:01+00:00",
+        "sample_size": 30,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 30,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T13:31:56.661422+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 673,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:06:25.182150+00:00",
+        "observed_at": "2026-11-29T01:05:59.252609+00:00",
+        "actual_window_seconds": 86374.070459,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 679086250,
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "github_topics": [
+        "async",
+        "asyncio",
+        "bittorent",
+        "bt",
+        "cross-platform",
+        "download-manager",
+        "downloader",
+        "fluent-design",
+        "ftp",
+        "http3",
+        "magnet",
+        "pyqt",
+        "pyside6",
+        "python",
+        "qt",
+        "quic",
+        "react",
+        "software",
+        "streaming"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "GPL-3.0",
+      "github_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "stars_count": 20520,
+      "forks_count": 1345,
+      "created_at": "2023-08-16T04:23:44+00:00",
+      "pushed_at": "2026-11-28T12:41:25+00:00",
+      "first_seen_at": "2026-11-20T01:09:22.722193+00:00",
+      "observed_at": "2026-11-29T01:09:50.357258+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 83,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-10-25",
+        "period_end": "2026-11-22",
+        "commits": 215,
+        "merged_prs": 7,
+        "active_contributors": 3,
+        "fetched_at": "2026-11-23T07:25:34.393231+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-11-28T12:41:10+00:00",
+        "started_at": "2026-11-28T13:24:06.086333+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-17T10:08:30+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-11-28T13:24:10.261260+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 667,
+        "status": "ready",
+        "baseline_at": "2026-11-28T01:09:56.395209+00:00",
+        "observed_at": "2026-11-29T01:09:50.357258+00:00",
+        "actual_window_seconds": 86393.962049,
+        "calculated_at": "2026-11-29T01:10:28.138512+00:00",
+        "source": "sampled_snapshots"
+      }
+    }
+  ]
+}
