@@ -1,0 +1,1766 @@
+{
+  "published_at": "2026-12-27T01:18:58.788934+00:00",
+  "as_of": "2026-12-27T01:18:58.161750+00:00",
+  "window": "24h",
+  "coverage": "Tracked public repositories only. Growth uses available recent history. Activity compares the latest four complete weeks across repositories with complete data; incomplete periods remain unavailable.",
+  "repositories": [
+    {
+      "id": 1510691550,
+      "full_name": "fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "GPL-3.0",
+      "github_url": "https://github.com/fursonek/smooth",
+      "stars_count": 6296,
+      "forks_count": 627,
+      "created_at": "2026-12-24T22:29:12+00:00",
+      "pushed_at": "2026-12-26T19:38:29+00:00",
+      "first_seen_at": "2026-12-25T12:08:12.537571+00:00",
+      "observed_at": "2026-12-27T01:10:10.413927+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": null,
+        "status": "collecting",
+        "refreshing": true,
+        "period_start": "2026-11-29",
+        "period_end": "2026-12-27",
+        "commits": null,
+        "merged_prs": null,
+        "active_contributors": null,
+        "fetched_at": null,
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T18:20:41+00:00",
+        "started_at": "2026-12-27T00:15:01.088970+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-26T16:00:12+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-27T00:15:06.745498+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 3451,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:13:00.608755+00:00",
+        "observed_at": "2026-12-27T01:10:10.413927+00:00",
+        "actual_window_seconds": 86229.805172,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1511861985,
+      "full_name": "anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "language": "C",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/anomalyco/bloodshot",
+      "stars_count": 2971,
+      "forks_count": 121,
+      "created_at": "2026-12-25T22:13:37+00:00",
+      "pushed_at": "2026-12-27T00:13:34+00:00",
+      "first_seen_at": "2026-12-26T00:38:22.746657+00:00",
+      "observed_at": "2026-12-27T01:12:04.727588+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": null,
+        "status": "collecting",
+        "refreshing": true,
+        "period_start": "2026-11-29",
+        "period_end": "2026-12-27",
+        "commits": null,
+        "merged_prs": null,
+        "active_contributors": null,
+        "fetched_at": null,
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-27T00:13:32+00:00",
+        "started_at": "2026-12-27T00:44:24.607691+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-25T22:12:44+00:00",
+        "sample_size": 96,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 96,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-27T00:44:32.186875+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 2538,
+        "status": "ready",
+        "baseline_at": "2026-12-26T00:38:22.746657+00:00",
+        "observed_at": "2026-12-27T00:40:45.372350+00:00",
+        "actual_window_seconds": 86542.625693,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1432967563,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "github_topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "AGPL-3.0",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "stars_count": 79967,
+      "forks_count": 3338,
+      "created_at": "2026-10-25T08:09:52+00:00",
+      "pushed_at": "2026-12-26T19:57:23+00:00",
+      "first_seen_at": "2026-10-30T05:00:31.829184+00:00",
+      "observed_at": "2026-12-27T01:07:21.817483+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 89,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 1677,
+        "merged_prs": 894,
+        "active_contributors": 1,
+        "fetched_at": "2026-12-20T14:15:50.476701+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-24T19:09:31+00:00",
+        "started_at": "2026-12-26T23:15:57.048142+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-13T04:56:41+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 200,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T23:16:04.114682+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 2296,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:11:04.894014+00:00",
+        "observed_at": "2026-12-27T01:07:21.817483+00:00",
+        "actual_window_seconds": 86176.923469,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1493371032,
+      "full_name": "anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "language": "C",
+      "github_topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/anomalyco/blood",
+      "stars_count": 13778,
+      "forks_count": 534,
+      "created_at": "2026-12-12T01:26:58+00:00",
+      "pushed_at": "2026-12-27T01:09:38+00:00",
+      "first_seen_at": "2026-12-12T14:06:36.504632+00:00",
+      "observed_at": "2026-12-27T01:10:09.046115+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 37,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 2,
+        "merged_prs": 0,
+        "active_contributors": 1,
+        "fetched_at": "2026-12-20T20:12:53.371262+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T13:31:23+00:00",
+        "started_at": "2026-12-26T14:25:00.421316+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-26T11:05:43+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T14:25:03.704836+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 2067,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:12:39.714991+00:00",
+        "observed_at": "2026-12-27T01:10:09.046115+00:00",
+        "actual_window_seconds": 86249.331124,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1183888342,
+      "full_name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "github_topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/stablyai/orca",
+      "stars_count": 215277,
+      "forks_count": 14033,
+      "created_at": "2026-03-17T03:28:57+00:00",
+      "pushed_at": "2026-12-27T01:07:11+00:00",
+      "first_seen_at": "2026-10-16T04:15:00.607313+00:00",
+      "observed_at": "2026-12-27T01:07:34.499937+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 100,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 14113,
+        "merged_prs": 11461,
+        "active_contributors": 237,
+        "fetched_at": "2026-12-20T09:29:24.858323+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 22,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 22,
+            "percent": 22
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T14:24:36+00:00",
+        "started_at": "2026-12-26T14:25:01.378801+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-26T12:44:53+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 22,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T14:25:04.731185+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1879,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:11:24.175167+00:00",
+        "observed_at": "2026-12-27T01:07:34.499937+00:00",
+        "actual_window_seconds": 86170.32477,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1162410458,
+      "full_name": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "github_topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/Thysrael/Horizon",
+      "stars_count": 19626,
+      "forks_count": 2708,
+      "created_at": "2026-02-20T08:22:45+00:00",
+      "pushed_at": "2026-12-27T00:02:01+00:00",
+      "first_seen_at": "2026-11-02T07:03:40.514497+00:00",
+      "observed_at": "2026-12-27T01:07:33.513301+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 85,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 68,
+        "merged_prs": 31,
+        "active_contributors": 25,
+        "fetched_at": "2026-12-20T10:27:39.997497+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 13,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 13,
+            "percent": 13
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T14:56:48+00:00",
+        "started_at": "2026-12-26T19:15:01.001237+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-18T01:33:17+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 13,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T19:15:06.371542+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1543,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:11:23.306718+00:00",
+        "observed_at": "2026-12-27T01:07:33.513301+00:00",
+        "actual_window_seconds": 86170.206583,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1461522454,
+      "full_name": "HuhDept/WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "language": "Rust",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "Apache-2.0",
+      "github_url": "https://github.com/HuhDept/WinRust",
+      "stars_count": 16313,
+      "forks_count": 974,
+      "created_at": "2026-11-17T14:27:06+00:00",
+      "pushed_at": "2026-12-26T20:56:24+00:00",
+      "first_seen_at": "2026-11-20T02:30:13.520796+00:00",
+      "observed_at": "2026-12-27T01:18:25.678821+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 95,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 781,
+        "merged_prs": 83,
+        "active_contributors": 76,
+        "fetched_at": "2026-12-22T03:38:52.702828+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T20:54:32+00:00",
+        "started_at": "2026-12-26T21:10:21.150124+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-26T16:30:01+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T21:10:25.779354+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1443,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:09:52.321677+00:00",
+        "observed_at": "2026-12-27T01:07:28.024811+00:00",
+        "actual_window_seconds": 86255.703134,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1121759870,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars_count": 12918,
+      "forks_count": 1188,
+      "created_at": "2025-12-23T14:04:45+00:00",
+      "pushed_at": "2026-12-26T21:10:08+00:00",
+      "first_seen_at": "2026-12-22T11:00:57.869801+00:00",
+      "observed_at": "2026-12-27T01:06:39.156982+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 75,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 19,
+        "merged_prs": 11,
+        "active_contributors": 5,
+        "fetched_at": "2026-12-22T11:03:17.778611+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T17:21:06+00:00",
+        "started_at": "2026-12-26T20:17:19.077507+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-21T14:03:20+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 200,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T20:17:23.732778+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1357,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:10:06.280598+00:00",
+        "observed_at": "2026-12-27T01:06:39.156982+00:00",
+        "actual_window_seconds": 86192.876384,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1415551131,
+      "full_name": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "github_topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "AGPL-3.0",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "stars_count": 38700,
+      "forks_count": 1257,
+      "created_at": "2026-10-12T12:11:07+00:00",
+      "pushed_at": "2026-12-27T01:00:02+00:00",
+      "first_seen_at": "2026-12-04T02:55:04.525935+00:00",
+      "observed_at": "2026-12-27T01:11:44.626790+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 93,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 2279,
+        "merged_prs": 33,
+        "active_contributors": 26,
+        "fetched_at": "2026-12-20T17:13:16.480940+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 90,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 90,
+            "percent": 90
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T10:42:02+00:00",
+        "started_at": "2026-12-26T17:36:25.495941+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-25T12:25:15+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 90,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T17:36:29.449643+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1333,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:04:26.872252+00:00",
+        "observed_at": "2026-12-27T01:01:27.897562+00:00",
+        "actual_window_seconds": 86221.02531,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1510069953,
+      "full_name": "yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "github_topics": [],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/yetone/alma",
+      "stars_count": 6152,
+      "forks_count": 976,
+      "created_at": "2026-12-24T12:09:19+00:00",
+      "pushed_at": "2026-12-27T01:08:50+00:00",
+      "first_seen_at": "2026-12-25T00:36:44.308055+00:00",
+      "observed_at": "2026-12-27T01:10:09.639174+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score_unavailable_reason": "prior_history",
+        "score": null,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 5803,
+        "merged_prs": 0,
+        "active_contributors": 1,
+        "fetched_at": "2026-12-25T00:37:56.660423+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 5,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 5,
+            "percent": 5
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-27T01:08:46+00:00",
+        "started_at": "2026-12-27T00:47:53.790392+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-26T22:41:23+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 5,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-27T01:10:16.446411+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1253,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:12:43.756697+00:00",
+        "observed_at": "2026-12-27T01:10:09.639174+00:00",
+        "actual_window_seconds": 86245.882477,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1449695486,
+      "full_name": "gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "github_topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/gelenmedya/rustyfiles",
+      "stars_count": 23310,
+      "forks_count": 1400,
+      "created_at": "2026-11-07T19:58:59+00:00",
+      "pushed_at": "2026-12-27T01:08:45+00:00",
+      "first_seen_at": "2026-11-29T02:38:41.653858+00:00",
+      "observed_at": "2026-12-27T01:11:48.710591+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 99,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 2601,
+        "merged_prs": 888,
+        "active_contributors": 99,
+        "fetched_at": "2026-12-20T15:18:01.944051+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 9,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 9,
+            "percent": 9
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T19:20:14+00:00",
+        "started_at": "2026-12-26T19:26:27.594526+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-26T10:21:43+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 9,
+        "examined_commits": 200,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T19:26:40.421120+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1250,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:04:30.105597+00:00",
+        "observed_at": "2026-12-27T01:01:29.312032+00:00",
+        "actual_window_seconds": 86219.206435,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1106996539,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "github_topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars_count": 173020,
+      "forks_count": 17954,
+      "created_at": "2025-11-30T11:36:31+00:00",
+      "pushed_at": "2026-12-26T16:07:47+00:00",
+      "first_seen_at": "2026-10-16T04:11:45.940729+00:00",
+      "observed_at": "2026-12-27T01:15:12.604911+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 88,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 82,
+        "merged_prs": 75,
+        "active_contributors": 38,
+        "fetched_at": "2026-12-20T08:11:26.620947+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 10,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 10,
+            "percent": 10
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T16:07:47+00:00",
+        "started_at": "2026-12-26T23:50:20.440902+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-11-25T19:04:31+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 10,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T23:50:23.710796+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1231,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:06:02.491497+00:00",
+        "observed_at": "2026-12-27T01:03:49.087064+00:00",
+        "actual_window_seconds": 86266.595567,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1481116531,
+      "full_name": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "github_topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "GPL-3.0",
+      "github_url": "https://github.com/wrong-nebula/sculta",
+      "stars_count": 39565,
+      "forks_count": 3050,
+      "created_at": "2026-12-02T18:09:07+00:00",
+      "pushed_at": "2026-12-25T08:10:52+00:00",
+      "first_seen_at": "2026-12-03T02:53:59.777265+00:00",
+      "observed_at": "2026-12-27T01:11:54.901513+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 62,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 391,
+        "merged_prs": 0,
+        "active_contributors": 49,
+        "fetched_at": "2026-12-20T17:11:26.013177+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 3,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 3,
+            "percent": 3
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-13T09:03:13+00:00",
+        "started_at": "2026-12-14T05:46:21.293972+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-10T23:55:55+00:00",
+        "sample_size": 94,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 3,
+        "examined_commits": 300,
+        "page_cap_reached": true,
+        "fetched_at": "2026-12-14T05:46:27.023559+00:00",
+        "refreshing": true
+      },
+      "growth": {
+        "value": 1102,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:04:34.050610+00:00",
+        "observed_at": "2026-12-27T01:01:32.047125+00:00",
+        "actual_window_seconds": 86217.996515,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1153130349,
+      "full_name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "github_topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/pingdotgg/t3code",
+      "stars_count": 113353,
+      "forks_count": 18628,
+      "created_at": "2026-02-08T23:46:22+00:00",
+      "pushed_at": "2026-12-27T01:06:41+00:00",
+      "first_seen_at": "2026-10-16T08:48:14.917892+00:00",
+      "observed_at": "2026-12-27T01:07:32.167455+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 100,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 14763,
+        "merged_prs": 8648,
+        "active_contributors": 254,
+        "fetched_at": "2026-12-20T11:15:36.698617+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 3,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 3,
+            "percent": 3
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T13:26:40+00:00",
+        "started_at": "2026-12-26T13:46:18.323675+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-26T03:19:57+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 3,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T13:46:28.496795+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1079,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:11:22.666559+00:00",
+        "observed_at": "2026-12-27T01:07:32.167455+00:00",
+        "actual_window_seconds": 86169.500896,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1410961834,
+      "full_name": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "github_topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "AGPL-3.0",
+      "github_url": "https://github.com/BaaRai/ARTEX",
+      "stars_count": 53900,
+      "forks_count": 19346,
+      "created_at": "2026-10-08T21:14:39+00:00",
+      "pushed_at": "2026-12-27T01:10:52+00:00",
+      "first_seen_at": "2026-11-16T09:27:21.592139+00:00",
+      "observed_at": "2026-12-27T01:18:14.905012+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 98,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 1146,
+        "merged_prs": 675,
+        "active_contributors": 89,
+        "fetched_at": "2026-12-20T13:21:21.635901+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 7,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 7,
+            "percent": 7
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T22:23:59+00:00",
+        "started_at": "2026-12-26T22:27:43.464498+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-25T00:06:47+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 7,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T22:27:47.731787+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 1050,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:07:38.453168+00:00",
+        "observed_at": "2026-12-27T01:03:55.378874+00:00",
+        "actual_window_seconds": 86176.925706,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1209966933,
+      "full_name": "morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "language": "TypeScript",
+      "github_topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "blood",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "touhou",
+        "typescript"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/morluto/rea",
+      "stars_count": 511760,
+      "forks_count": 121545,
+      "created_at": "2026-04-14T00:51:32+00:00",
+      "pushed_at": "2026-12-27T01:18:01+00:00",
+      "first_seen_at": "2026-10-16T02:29:18.975098+00:00",
+      "observed_at": "2026-12-27T01:18:08.122372+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 100,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 8523,
+        "merged_prs": 6970,
+        "active_contributors": 198,
+        "fetched_at": "2026-12-20T14:15:40.558589+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 15,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 15,
+            "percent": 15
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T21:37:15+00:00",
+        "started_at": "2026-12-26T21:38:12.390850+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-26T17:33:54+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 15,
+        "examined_commits": 100,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T21:38:23.836044+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 916,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:09:44.934339+00:00",
+        "observed_at": "2026-12-27T01:06:07.732290+00:00",
+        "actual_window_seconds": 86182.797951,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1497050842,
+      "full_name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "github_topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/walidboulanouar/freefall",
+      "stars_count": 44567,
+      "forks_count": 7375,
+      "created_at": "2026-12-15T00:03:35+00:00",
+      "pushed_at": "2026-12-26T23:25:53+00:00",
+      "first_seen_at": "2026-12-15T11:48:32.037076+00:00",
+      "observed_at": "2026-12-27T01:08:22.291917+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 89,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 241,
+        "merged_prs": 16,
+        "active_contributors": 100,
+        "fetched_at": "2026-12-21T06:14:34.123381+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 59,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 52,
+            "percent": 59
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-26T17:49:19+00:00",
+        "started_at": "2026-12-26T20:02:18.005295+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-15T00:03:34+00:00",
+        "sample_size": 88,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 52,
+        "examined_commits": 88,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T20:02:26.797039+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 916,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:12:41.063476+00:00",
+        "observed_at": "2026-12-27T01:08:22.291917+00:00",
+        "actual_window_seconds": 86141.228441,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1450525814,
+      "full_name": "Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "github_topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "AGPL-3.0",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "stars_count": 27932,
+      "forks_count": 1102,
+      "created_at": "2026-11-08T17:57:47+00:00",
+      "pushed_at": "2026-12-26T08:11:47+00:00",
+      "first_seen_at": "2026-11-30T14:10:20.898069+00:00",
+      "observed_at": "2026-12-27T01:15:26.788820+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 89,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 1810,
+        "merged_prs": 129,
+        "active_contributors": 2,
+        "fetched_at": "2026-12-21T04:25:38.565075+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-25T18:17:30+00:00",
+        "started_at": "2026-12-26T14:11:43.177568+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-23T07:19:39+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 200,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T14:11:51.109682+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 849,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:04:30.917360+00:00",
+        "observed_at": "2026-12-27T01:01:30.020958+00:00",
+        "actual_window_seconds": 86219.103598,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 369288584,
+      "full_name": "RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "language": "JavaScript",
+      "github_topics": [
+        "bilibili",
+        "collection",
+        "video"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": null,
+      "github_url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "stars_count": 6326,
+      "forks_count": 390,
+      "created_at": "2021-05-20T17:31:25+00:00",
+      "pushed_at": "2026-12-26T00:30:47+00:00",
+      "first_seen_at": "2026-12-23T02:04:56.190416+00:00",
+      "observed_at": "2026-12-27T01:08:25.590164+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 0,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 0,
+        "merged_prs": 0,
+        "active_contributors": 0,
+        "fetched_at": "2026-12-23T02:07:52.553900+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 0,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-25T15:38:39+00:00",
+        "started_at": "2026-12-26T14:25:04.899315+00:00",
+        "prs_checked": 45,
+        "range_start": "2021-12-10T10:29:32+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 0,
+        "examined_commits": 182,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T14:25:07.360103+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 829,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:11:12.183412+00:00",
+        "observed_at": "2026-12-27T01:08:25.590164+00:00",
+        "actual_window_seconds": 86233.406752,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    },
+    {
+      "id": 1136590548,
+      "full_name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "github_topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "category": null,
+      "classification_status": "not_classified",
+      "license": "MIT",
+      "github_url": "https://github.com/affaan-m/ECC",
+      "stars_count": 329771,
+      "forks_count": 48049,
+      "created_at": "2026-01-18T00:51:51+00:00",
+      "pushed_at": "2026-12-23T12:51:01+00:00",
+      "first_seen_at": "2026-10-16T02:29:24.562063+00:00",
+      "observed_at": "2026-12-27T01:18:02.548663+00:00",
+      "tier": "hot",
+      "fork": false,
+      "archived": false,
+      "activity": {
+        "score": 92,
+        "status": "ready",
+        "refreshing": true,
+        "period_start": "2026-11-22",
+        "period_end": "2026-12-20",
+        "commits": 412,
+        "merged_prs": 75,
+        "active_contributors": 24,
+        "fetched_at": "2026-12-20T08:12:20.837363+00:00",
+        "method": "relative_percentile"
+      },
+      "ai_index": {
+        "score": 3,
+        "tools": [
+          {
+            "tool": "claude_code",
+            "count": 3,
+            "percent": 3
+          },
+          {
+            "tool": "codex",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "other",
+            "count": 0,
+            "percent": 0
+          },
+          {
+            "tool": "multiple",
+            "count": 0,
+            "percent": 0
+          }
+        ],
+        "status": "ready",
+        "range_end": "2026-12-23T12:51:01+00:00",
+        "started_at": "2026-12-26T23:21:26.823166+00:00",
+        "prs_checked": 100,
+        "range_start": "2026-12-20T07:44:22+00:00",
+        "sample_size": 100,
+        "rule_version": "ai-attribution-v1",
+        "matched_commits": 3,
+        "examined_commits": 200,
+        "page_cap_reached": false,
+        "fetched_at": "2026-12-26T23:21:31.300892+00:00",
+        "refreshing": false
+      },
+      "growth": {
+        "value": 817,
+        "status": "ready",
+        "baseline_at": "2026-12-26T01:09:42.865744+00:00",
+        "observed_at": "2026-12-27T01:06:04.355208+00:00",
+        "actual_window_seconds": 86181.489464,
+        "calculated_at": "2026-12-27T01:11:31.801702+00:00",
+        "source": "sampled_snapshots"
+      }
+    }
+  ]
+}
